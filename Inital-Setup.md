@@ -9,3 +9,10 @@ There are a number of ways to do this.
 * **Recommend** [Balena Etcher](https://www.balena.io/etcher/)
 * Raspberry Pi Foundation imager
 * _Linux only_ - you can use ```dd```
+
+## Pre-Boot Configuration
+This section is only if you want to boot your Raspberry Pi _headless_ (without a directly connected monitor, keyboard or mouse.)
+
+## Hardware Setup
+## First Boot
+## Post-Boot configuration

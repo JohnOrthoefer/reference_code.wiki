@@ -18,6 +18,7 @@ Note- make sure you _eject_ the SD card when the writing is done.  Since this wi
 
 ## Pre-Boot Configuration
 This section is only if you want to boot your Raspberry Pi _headless_ (without a directly connected monitor, keyboard or mouse.)
+### Setting up WiFi
 * Eject and Reinsert the card.  You should now see disk mounted called _boot_.  
 * In an editor, that makes plain text files.  Avoid programs like _Microsoft Word_ which do not work well with plain text files. 
 * In the _boot_ directory/folder put a file called `wpa_supplicant.conf` The items inside the `${}` you need to replace with your answers. 
@@ -33,7 +34,7 @@ network={ scan_ssid=1 ssid="${YOUR_SSID}" psk="${YOUR_WIFIPASS}" }
 ## Hardware Setup
 * Monitor (or TV) with an HDMI port.  The kit includes a Micro-HDMI to HDMI cable. 
 * USB Keyboard and Mouse.  You'll need to provide these. 
-* USB-C Power Supply.  The kit provides a 3 watt USB-C power supply.
+* USB-C Power Supply.  The kit provides a 3 watt USB-C power supply. The power for the Raspberry Pi is the USB-C connector closest to the corner. 
 
 ## First Boot
 ## Post-Boot configuration

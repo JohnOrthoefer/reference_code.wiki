@@ -31,5 +31,9 @@ network={ scan_ssid=1 ssid="${YOUR_SSID}" psk="${YOUR_WIFIPASS}" }
 ```
 
 ## Hardware Setup
+* Monitor (or TV) with an HDMI port.  The kit includes a Micro-HDMI to HDMI cable. 
+* USB Keyboard and Mouse.  You'll need to provide these. 
+* USB-C Power Supply.  The kit provides a 3 watt USB-C power supply.
+
 ## First Boot
 ## Post-Boot configuration

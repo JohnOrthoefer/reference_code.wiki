@@ -6,12 +6,29 @@ There are two locations to get a boot image for the Raspberry Pi. The students o
 
 ## Copy the image to an SD card
 There are a number of ways to do this.  
+### Hardware
+You'll need a USB SD-Card adapter or a computer with a built in SD-Card slot.  The cards we shipped came with a microSD to SD, since most computers have SD card slots.
+ 
+### Software 
 * **Recommend** [Balena Etcher](https://www.balena.io/etcher/)
 * Raspberry Pi Foundation imager
 * _Linux only_ - you can use ```dd```
 
+Note- make sure you _eject_ the SD card when the writing is done.  Since this will make sure everything is written. 
+
 ## Pre-Boot Configuration
 This section is only if you want to boot your Raspberry Pi _headless_ (without a directly connected monitor, keyboard or mouse.)
+* Eject and Reinsert the card.  You should now see disk mounted called _boot_.  
+* In an editor, that makes plain text files.  Avoid programs like _Microsoft Word_ which do not work well with plain text files. 
+* In the _boot_ directory/folder put a file called `wpa_supplicant.conf` The items inside the `${}` you need to replace with your answers. 
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=us
+
+network={ scan_ssid=1 ssid="${YOUR_SSID}" psk="${YOUR_WIFIPASS}" }
+```
 
 ## Hardware Setup
 ## First Boot

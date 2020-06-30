@@ -37,4 +37,10 @@ network={ scan_ssid=1 ssid="${YOUR_SSID}" psk="${YOUR_WIFIPASS}" }
 * USB-C Power Supply.  The kit provides a 3 watt USB-C power supply. The power for the Raspberry Pi is the USB-C connector closest to the corner. 
 
 ## First Boot
+If you have a head (monitor, keyboard, mouse) connected the default is to just drop you into a graphical user interface (GUI) already logged in.   
+
+If you are doing a headless configuration, you'll need to find your Pi on the network, as it will get some random IP address from your network Dynamic Host Configuration Protocol (DHCP) server.  For most home setups the DHCP server is your home router. 
+
+### Finding your IP Address
+* open a command shell (cmd on windows, or Terminal on Mac) and `ping raspberry.local`
 ## Post-Boot configuration
